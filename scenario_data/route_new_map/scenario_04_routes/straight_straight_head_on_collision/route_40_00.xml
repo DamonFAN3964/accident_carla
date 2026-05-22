@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <route id="40" town="Town04">
+    <weather cloudiness="0" precipitation="0" precipitation_deposits="0" wind_intensity="0" sun_azimuth_angle="0" sun_altitude_angle="70" fog_density="0" fog_distance="0" wetness="0" />
+    <waypoint pitch="-2.97" roll="0.00" x="-184.81" y="9.20" yaw="-179.92" z="5.52" />
+    <waypoint pitch="-2.97" roll="0.00" x="-176.81" y="9.21" yaw="-179.92" z="5.93" />
+    <waypoint pitch="-2.97" roll="0.00" x="-152.81" y="9.24" yaw="-179.92" z="7.17" />
+    <waypoint pitch="-2.97" roll="0.00" x="-136.81" y="9.26" yaw="-179.92" z="8.00" />
+  </route>
+</routes>
